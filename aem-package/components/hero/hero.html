@@ -1,0 +1,36 @@
+<!-- aem-package/components/hero/hero.html (HTL Sightly Stub) -->
+<sly data-sly-use.hero="com.aemsolutions.core.models.HeroModel"
+     data-sly-use.template="core/wcm/components/commons/v1/templates.html">
+    
+    <section id="${properties.sectionId || 'hero'}" class="hero-section hero-split reveal">
+      <div class="hero-left">
+        <h1 class="massive-hey">
+            ${properties.title @ context='text'} 
+            <br data-sly-test="${properties.accentTitle}">
+            <span data-sly-test="${properties.accentTitle}">${properties.accentTitle @ context='text'}</span>
+        </h1>
+        <p class="friendly-subtext" data-sly-test="${properties.description}">${properties.description @ context='html'}</p>
+        
+        <a data-sly-test="${properties.ctaLink}" 
+           href="${properties.ctaLink @ extension='html'}" 
+           class="btn-brutal bg-black" style="margin-top: 20px; align-self: flex-start; margin-bottom: 40px;">
+           ${properties.ctaText @ context='text'}
+        </a>
+        
+        <div class="hero-theme-toggle">
+          <label class="pill-switch">
+             <input type="checkbox" id="hero-theme-toggle">
+             <span class="pill-slider-btn"></span>
+          </label>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="portrait-wrapper">
+          <img src="${properties.fileReference || 'hero_portrait.png'}" alt="Futuristic Portrait" class="hero-portrait-img">
+        </div>
+      </div>
+    </section>
+
+    <sly data-sly-call="${template.placeholder @ isEmpty=!properties.title, classAppend='cmp-hero'}"></sly>
+</sly>

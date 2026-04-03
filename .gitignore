@@ -1,0 +1,15 @@
+# Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Environment Variables
+.env
+.env.local
+
+# Backend user data / testing files
+backend/leads.json
+
+# System Files
+.DS_Store
+Thumbs.db

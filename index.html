@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agency of AEM Solutions | Brutalist Portfolio</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Anton for massive bold headers, Inter for readability -->
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="theme-mustard">
+
+  <!-- Brutalist CSS Cursor -->
+  <div id="brutal-cursor"></div>
+
+  <!-- Top Horizontal Navigation -->
+  <header class="top-nav transparent-nav">
+    <div class="logo">
+      <a href="#hero">AEM<strong>SOLUTIONS</strong></a>
+    </div>
+    <nav class="nav-right">
+      <a href="#projects" class="nav-link">WORK</a>
+      <a href="#services" class="nav-link">SERVICES</a>
+      <a href="#about" class="nav-link">ABOUT</a>
+      <a href="#team" class="nav-link">TEAM</a>
+      <a href="#contact" class="nav-link">CONTACT</a>
+      <a href="mailto:aem.solutions26@gmail.com" class="talk-link">LET'S TALK</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section hero-split">
+      <div class="hero-left">
+        <h1 class="massive-hey">HEY!</h1>
+        <p class="friendly-subtext">We are a premium <strong>Agency of Web Developers</strong>. We design and construct bleeding-edge frontend interfaces, robust AEM backends, and full-stack digital experiences that dominate the browser.</p>
+        
+        <div class="hero-theme-toggle">
+          <label class="pill-switch">
+             <input type="checkbox" id="hero-theme-toggle">
+             <span class="pill-slider-btn"></span>
+          </label>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="portrait-wrapper">
+          <img src="hero_portrait.png" alt="Futuristic Portrait" class="hero-portrait-img">
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects / Work Section (Horizontal Scroll/Slider) -->
+    <section id="projects" class="section projects-section">
+      <h2 class="bg-text">WORK</h2>
+      <div class="projects-slider">
+        <!-- Project 1 -->
+        <div class="project-slide brutal-card">
+          <div class="project-header bg-pink">
+            <h3>Global E-Commerce Replatform</h3>
+            <div class="tags">
+              <span>AEM</span><span>FRONTEND</span><span>BACKEND</span>
+            </div>
+          </div>
+          <div class="project-image-box">
+             <div class="placeholder-img">PROJECT IMAGE GOES HERE</div>
+          </div>
+        </div>
+        <!-- Project 2 -->
+        <div class="project-slide brutal-card">
+          <div class="project-header bg-yellow">
+            <h3>Financial Hub Portal</h3>
+            <div class="tags">
+              <span>ARCHITECTURE</span><span>HEADLESS</span>
+            </div>
+          </div>
+          <div class="project-image-box">
+            <div class="placeholder-img">PROJECT IMAGE GOES HERE</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section (Horizontal Brutalist Carousel) -->
+    <section id="services" class="section services-horizontal-section">
+      <div class="container services-header-container">
+        <div class="services-header">
+          <h2 class="section-title">SERVICES</h2>
+          <p class="service-desc">We're a full stack AEM agency which means we can take any project from ground zero to launch. If you have a project you'd like to discuss please <a href="#contact">get in touch</a>.</p>
+        </div>
+      </div>
+      
+      <div class="services-carousel-wrapper">
+        <div class="services-carousel" id="services-carousel">
+          <div class="services-transit-line"></div>
+          
+          <!-- Card 1 -->
+          <div class="service-carousel-card brutal-card">
+            <!-- Top -->
+            <div class="card-tier-top bg-pink">
+              <div class="transit-node"></div>
+              <h3 class="massive-abbr">DES</h3>
+            </div>
+            <!-- Middle -->
+            <div class="card-tier-mid bg-grey">
+              <h4 class="service-title-bold" style="color: var(--c-black);">DESIGN & UI/UX</h4>
+              <div class="process-timeline">
+                <span class="timeline-dot"></span>
+                <span class="timeline-line"></span>
+                <span class="timeline-dot"></span>
+                <span class="timeline-line"></span>
+                <span class="timeline-dot"></span>
+              </div>
+            </div>
+            <!-- Bottom -->
+            <div class="card-tier-bot">
+              <div class="process-flow">WIR <span class="arrow">&rarr;</span> UI <span class="arrow">&rarr;</span> PRO</div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="service-carousel-card brutal-card">
+             <!-- Top -->
+            <div class="card-tier-top bg-yellow">
+              <div class="transit-node"></div>
+              <h3 class="massive-abbr">DEV</h3>
+            </div>
+            <!-- Middle -->
+            <div class="card-tier-mid bg-grey">
+              <h4 class="service-title-bold" style="color: var(--c-black);">AEM DEVELOPMENT</h4>
+              <div class="process-timeline">
+                <span class="timeline-dot"></span>
+                <span class="timeline-line"></span>
+                <span class="timeline-dot"></span>
+                <span class="timeline-line"></span>
+                <span class="timeline-dot"></span>
+              </div>
+            </div>
+            <!-- Bottom -->
+            <div class="card-tier-bot">
+              <div class="process-flow">HTL <span class="arrow">&rarr;</span> CMP <span class="arrow">&rarr;</span> INT</div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="service-carousel-card brutal-card">
+             <!-- Top -->
+            <div class="card-tier-top bg-green">
+              <div class="transit-node"></div>
+              <h3 class="massive-abbr">MGT</h3>
+            </div>
+            <!-- Middle -->
+            <div class="card-tier-mid bg-grey">
+              <h4 class="service-title-bold" style="color: var(--c-black);">LEAD & DELIVERY</h4>
+              <div class="process-timeline">
+                <span class="timeline-dot"></span>
+                <span class="timeline-line"></span>
+                <span class="timeline-dot"></span>
+                <span class="timeline-line"></span>
+                <span class="timeline-dot"></span>
+              </div>
+            </div>
+            <!-- Bottom -->
+            <div class="card-tier-bot">
+              <div class="process-flow">PLN <span class="arrow">&rarr;</span> SPR <span class="arrow">&rarr;</span> REL</div>
+            </div>
+          </div>
+          
+          <!-- Card 4 -->
+          <div class="service-carousel-card brutal-card">
+             <!-- Top -->
+            <div class="card-tier-top bg-blue-dark">
+              <div class="transit-node"></div>
+              <h3 class="massive-abbr" style="color: var(--c-white);">SEO</h3>
+            </div>
+            <!-- Middle -->
+            <div class="card-tier-mid bg-grey">
+              <h4 class="service-title-bold" style="color: var(--c-black);">PERFORMANCE</h4>
+              <div class="process-timeline">
+                <span class="timeline-dot"></span>
+                <span class="timeline-line"></span>
+                <span class="timeline-dot"></span>
+                <span class="timeline-line"></span>
+                <span class="timeline-dot"></span>
+              </div>
+            </div>
+            <!-- Bottom -->
+            <div class="card-tier-bot">
+              <div class="process-flow">AUD <span class="arrow">&rarr;</span> OPT <span class="arrow">&rarr;</span> RNK</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section bg-green">
+      <div class="container">
+        <div class="about-card brutal-card bg-white">
+          <div class="about-grid">
+            <div class="about-title-col">
+              <h2 class="massive-title">ABOUT</h2>
+            </div>
+            <div class="about-text-col">
+              <h4>BIO</h4>
+              <p>We are a highly specialized AEM architecture and development agency. We bridge the gap between heavy enterprise requirements and beautiful frontend executions.</p>
+              <p>Whether setting the direction through intelligent strategy, or tactical execution through digital channels, we establish scalable components for content authors.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Marquee Banner (Animated Ticker) -->
+    <div class="marquee-wrapper">
+      <div class="marquee">
+        AEM WEB SOLUTIONS &nbsp; / &nbsp; AEM WEB SOLUTIONS &nbsp; / &nbsp; AEM WEB SOLUTIONS &nbsp; / &nbsp; AEM WEB SOLUTIONS &nbsp; / &nbsp; AEM WEB SOLUTIONS &nbsp; / &nbsp; AEM WEB SOLUTIONS
+      </div>
+    </div>
+
+    <!-- Team Section -->
+    <section id="team" class="section team-section">
+      <div class="container">
+        <h2 class="section-title">TEAM</h2>
+        <div class="team-grid">
+          <div class="team-member brutal-card bg-white">
+            <h3 class="team-name">Sk. Asif Ali</h3>
+            <span class="role text-red">Frontend & UI/UX</span>
+          </div>
+          <div class="team-member brutal-card bg-white">
+            <h3 class="team-name">S. Enosh</h3>
+            <span class="role text-purple">Backend Developer</span>
+          </div>
+          <div class="team-member brutal-card bg-white">
+            <h3 class="team-name">S. Manikanta</h3>
+            <span class="role text-green">Project Manager</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Footer -->
+    <section id="contact" class="section contact-section bg-blue-dark">
+      <div class="container">
+        <h2 class="massive-title text-yellow">LET'S BUILD</h2>
+        <div class="contact-grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 50px; text-align: left; margin-top: 40px; margin-bottom: 50px;">
+          <div class="contact-info">
+            <h2 class="contact-email" style="font-size: clamp(1.2rem, 3vw, 2.5rem); overflow-wrap: break-word;"><a href="mailto:aem.solutions26@gmail.com">aem.solutions26@gmail.com</a></h2>
+          </div>
+          
+          <!-- Brulalist Form handled by Node.js Backend -->
+          <div class="contact-form-box brutal-card bg-white" style="padding: 2rem; color: var(--c-black);">
+            <form id="lead-form">
+              <input type="text" id="lead-name" name="name" placeholder="YOUR NAME" required style="width: 100%; border: var(--border-thick); padding: 10px; margin-bottom: 20px; font-family: var(--font-heading); font-size: 1.2rem;">
+              <input type="email" id="lead-email" name="email" placeholder="YOUR EMAIL" required style="width: 100%; border: var(--border-thick); padding: 10px; margin-bottom: 20px; font-family: var(--font-heading); font-size: 1.2rem;">
+              <input type="tel" id="lead-phone" name="phone" placeholder="YOUR PHONE" style="width: 100%; border: var(--border-thick); padding: 10px; margin-bottom: 20px; font-family: var(--font-heading); font-size: 1.2rem;">
+              <textarea id="lead-message" name="message" placeholder="WHAT DO YOU WANT TO BUILD?" required rows="4" style="width: 100%; border: var(--border-thick); padding: 10px; margin-bottom: 20px; font-family: var(--font-heading); font-size: 1.2rem;"></textarea>
+              <button type="submit" id="lead-submit-btn" class="btn-brutal bg-red" style="width: 100%; font-size: 1.5rem; cursor: pointer;">SEND IT</button>
+              <div id="form-feedback" style="margin-top: 15px; font-family: var(--font-body); font-weight: 800; text-align: center;"></div>
+            </form>
+          </div>
+        </div>
+        
+        <!-- Toggle removed from footer as it was moved to hero section -->
+      </div>
+    </section>
+
+  </main>
+
+  <!-- WhatsApp Floating Widget -->
+  <a href="https://wa.me/917013391943?text=Hello%20Web%20Solutions,%20I%20want%20to%20know%20more%20about%20your%20services" target="_blank" class="whatsapp-float brutal-card bg-green">
+    <div style="font-family: var(--font-heading); font-size: 1.5rem; text-align: center; color: white;">
+      CHAT<br>WITH US<br>🟢
+    </div>
+  </a>
+
+  <!-- Marquee Clone script, Animations trigger, and Form Backend Hook -->
+  <script src="script.js" defer></script>
+</body>
+</html>
