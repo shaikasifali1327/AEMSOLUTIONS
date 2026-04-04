@@ -18,6 +18,23 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     }
 
+    // Theme Toggle Setup
+    const themeToggle = document.getElementById("theme-toggle");
+    if (themeToggle) {
+        // Set initial state based on body class
+        themeToggle.checked = document.body.classList.contains("theme-skyblue");
+        
+        themeToggle.addEventListener("change", (e) => {
+            if (e.target.checked) {
+                document.body.classList.remove("theme-mustard");
+                document.body.classList.add("theme-skyblue");
+            } else {
+                document.body.classList.remove("theme-skyblue");
+                document.body.classList.add("theme-mustard");
+            }
+        });
+    }
+
     // 0. Custom Brutalist Cursor
     const customCursor = document.getElementById('brutal-cursor');
     if (customCursor) {
