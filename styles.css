@@ -223,10 +223,8 @@ a {
 
 /* Float Toggle bottom-center of the Left Column */
 .hero-theme-toggle {
-  position: absolute;
-  bottom: 40px;
-  left: 50%;
-  transform: translateX(-50%);
+  margin-top: 2rem;
+  display: block;
 }
 
 .pill-switch {
@@ -662,35 +660,7 @@ h4 {
   cursor: grab;
 }
 
-/* Custom Brutalist CSS Cursor */
-body {
-  cursor: none;
-}
 
-a, button, input, textarea, .projects-slider, .brutal-card, .toggle-switch, .whatsapp-float {
-  cursor: none !important;
-}
-
-#brutal-cursor {
-  position: fixed;
-  top: 0; left: 0;
-  width: 25px; height: 25px;
-  background: #FFFFFF;
-  mix-blend-mode: difference;
-  border-radius: 50%;
-  pointer-events: none;
-  z-index: 999999;
-  transition: transform 0.1s cubic-bezier(0.175, 0.885, 0.32, 1.275), width 0.1s ease, height 0.1s ease;
-  transform: translate(-50%, -50%);
-}
-
-#brutal-cursor.cursor-click {
-  width: 45px;
-  height: 45px;
-  background: #FFEC00; /* Pop to yellow */
-  mix-blend-mode: normal;
-  border: 4px solid #000;
-}
 
 .whatsapp-float {
   position: fixed;
@@ -782,7 +752,7 @@ a, button, input, textarea, .projects-slider, .brutal-card, .toggle-switch, .wha
     text-align: center;
   }
 
-  .massive-hey { font-size: clamp(6rem, 15vw, 10rem); }
+  .massive-hey { font-size: clamp(4rem, 15vw, 8rem); margin-bottom: 1rem; }
   
   .hero-right {
     width: 100%;
@@ -798,10 +768,31 @@ a, button, input, textarea, .projects-slider, .brutal-card, .toggle-switch, .wha
 }
 
 @media (max-width: 768px) {
-  .services-carousel { grid-template-columns: 1fr; }
-  .project-slide { min-width: 100%; }
-  .massive-title { font-size: 5rem; }
+  /* Services Carousal Side-by-Side Slide */
+  .services-carousel { 
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    gap: 20px;
+    padding-bottom: 20px;
+    -webkit-overflow-scrolling: touch;
+  }
+  .service-carousel-card {
+    min-width: 85vw;
+    flex-shrink: 0;
+    scroll-snap-align: center;
+  }
+
+  /* General Padding Refinement */
+  .container { padding: 40px 5%; }
+  .projects-section { padding: 40px 0; }
+  .contact-section { padding: 60px 5%; }
   
+  .project-slide { min-width: 85vw; }
+  .massive-title { font-size: 4rem; }
+  
+  .team-slider-wrapper { min-height: auto; padding: 1.5rem; }
+  .slider-center { min-height: 250px; }
   .team-member { padding: 1rem; }
   .footer-bottom { flex-direction: column; text-align: center; }
 }

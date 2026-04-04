@@ -35,18 +35,7 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     }
 
-    // 0. Custom Brutalist Cursor
-    const customCursor = document.getElementById('brutal-cursor');
-    if (customCursor) {
-        document.addEventListener('mousemove', (e) => {
-            customCursor.style.left = `${e.clientX}px`;
-            customCursor.style.top = `${e.clientY}px`;
-        });
-        
-        // Dynamic click pop effect
-        document.addEventListener('mousedown', () => customCursor.classList.add('cursor-click'));
-        document.addEventListener('mouseup', () => customCursor.classList.remove('cursor-click'));
-    }
+
 
     // 1. Marquee infinitely scrolling text loop logic
     const marquee = document.querySelector('.marquee');
