@@ -1,4 +1,23 @@
 document.addEventListener("DOMContentLoaded", () => {
+    // Mobile Hamburger Menu Setup
+    const hamburger = document.getElementById("hamburger");
+    const navRight = document.getElementById("nav-right");
+    
+    if (hamburger && navRight) {
+        hamburger.addEventListener("click", () => {
+            hamburger.classList.toggle("active");
+            navRight.classList.toggle("active");
+        });
+
+        // Close menu when clicking a link
+        document.querySelectorAll(".nav-right a").forEach(link => {
+            link.addEventListener("click", () => {
+                hamburger.classList.remove("active");
+                navRight.classList.remove("active");
+            });
+        });
+    }
+
     // 0. Custom Brutalist Cursor
     const customCursor = document.getElementById('brutal-cursor');
     if (customCursor) {

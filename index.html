@@ -21,7 +21,12 @@
     <div class="logo">
       <a href="#hero">AEM<strong>SOLUTIONS</strong></a>
     </div>
-    <nav class="nav-right">
+    <div class="hamburger" id="hamburger">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </div>
+    <nav class="nav-right" id="nav-right">
       <a href="#projects" class="nav-link">WORK</a>
       <a href="#services" class="nav-link">SERVICES</a>
       <a href="#about" class="nav-link">ABOUT</a>
@@ -339,6 +344,35 @@
     </section>
 
   </main>
+
+  <!-- Proper Brutalist Footer -->
+  <footer class="footer-section bg-black text-white" style="position: relative; z-index: 10;">
+    <div class="container footer-container" style="padding: 60px 5%; border-top: var(--border-thick);">
+      <div class="footer-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 40px;">
+        <div class="footer-branding">
+          <h2 style="font-family: var(--font-heading); font-size: 2.5rem; margin-bottom: 10px;">AEM<strong class="text-yellow">SOLUTIONS</strong></h2>
+          <p style="font-family: var(--font-body); opacity: 0.8; max-width: 300px; line-height: 1.5;">Bleeding-edge frontend interfaces, robust AEM backends, and full-stack digital experiences.</p>
+        </div>
+        <div class="footer-links" style="display: flex; flex-direction: column; gap: 10px; font-family: var(--font-heading); font-size: 1.2rem;">
+          <h4 style="margin-bottom: 15px; color: var(--c-yellow); font-size: 1.5rem;">EXPLORE</h4>
+          <a href="#projects" style="transition: color 0.2s;">WORK</a>
+          <a href="#services" style="transition: color 0.2s;">SERVICES</a>
+          <a href="#about" style="transition: color 0.2s;">ABOUT</a>
+          <a href="#team" style="transition: color 0.2s;">TEAM</a>
+        </div>
+        <div class="footer-socials" style="display: flex; flex-direction: column; gap: 10px; font-family: var(--font-heading); font-size: 1.2rem;">
+          <h4 style="margin-bottom: 15px; color: var(--c-yellow); font-size: 1.5rem;">SOCIAL</h4>
+          <a href="https://www.linkedin.com" target="_blank" style="transition: color 0.2s;">LINKEDIN</a>
+          <a href="https://www.instagram.com" target="_blank" style="transition: color 0.2s;">INSTAGRAM</a>
+          <a href="https://twitter.com" target="_blank" style="transition: color 0.2s;">TWITTER</a>
+        </div>
+      </div>
+      <div class="footer-bottom" style="margin-top: 60px; border-top: 2px dashed #444; padding-top: 20px; display: flex; justify-content: space-between; align-items: center; font-family: var(--font-body); font-size: 0.9rem; opacity: 0.6; flex-wrap: wrap; gap: 20px;">
+        <p>&copy; 2026 AEM Solutions. All rights reserved.</p>
+        <p>Designed with <span style="color: var(--c-red); font-size: 1.2rem;">&hearts;</span> by AEM Team</p>
+      </div>
+    </div>
+  </footer>
 
   <!-- WhatsApp Floating Widget -->
   <a href="https://wa.me/917013391943?text=Hello,%20I'd%20love%20to%20get%20a%20pricing%20quote!" target="_blank" class="whatsapp-float brutal-card bg-green">

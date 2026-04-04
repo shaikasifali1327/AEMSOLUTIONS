@@ -714,6 +714,31 @@ a, button, input, textarea, .projects-slider, .brutal-card, .toggle-switch, .wha
   100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(0, 166, 62, 0); }
 }
 
+/* Hamburger Icon styling */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 30px;
+  height: 21px;
+  cursor: pointer;
+  z-index: 10001;
+  margin-right: 20px;
+}
+
+.hamburger .bar {
+  display: block;
+  width: 30px;
+  height: 3px;
+  background-color: var(--theme-text, var(--c-black));
+  border-radius: 3px;
+  transition: all 0.3s ease;
+}
+
+.hamburger.active .bar:nth-child(1) { transform: translateY(9px) rotate(45deg); }
+.hamburger.active .bar:nth-child(2) { opacity: 0; }
+.hamburger.active .bar:nth-child(3) { transform: translateY(-9px) rotate(-45deg); }
+
 /* Responsive fixes */
 @media (max-width: 1200px) {
   .services-carousel { grid-template-columns: repeat(2, 1fr); row-gap: 50px; }
@@ -721,16 +746,64 @@ a, button, input, textarea, .projects-slider, .brutal-card, .toggle-switch, .wha
 }
 
 @media (max-width: 992px) {
-  .top-nav nav { display: none; }
+  .hamburger { display: flex; }
+  
+  .top-nav nav {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 100vw;
+    height: 100vh;
+    background-color: var(--theme-bg, #fff);
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: right 0.4s ease-in-out;
+    z-index: 10000;
+  }
+  
+  .top-nav nav.active { right: 0; }
+  
+  .top-nav nav a {
+    font-size: 2rem;
+    margin: 15px 0;
+  }
+
+  .hero-split {
+    flex-direction: column;
+    padding-top: 80px;
+    height: auto;
+  }
+  
+  .hero-left {
+    width: 100%;
+    padding: 2rem 5%;
+    align-items: center;
+    text-align: center;
+  }
+
+  .massive-hey { font-size: clamp(6rem, 15vw, 10rem); }
+  
+  .hero-right {
+    width: 100%;
+    padding: 0 5%;
+  }
+
   .about-grid { grid-template-columns: 1fr; gap: 2rem; }
   .services-header { flex-direction: column; gap: 20px; }
   .project-slide { min-width: 90vw; flex-direction: column; height: auto; }
   .project-header { width: 100%; border-right: none; border-bottom: var(--border-thick); }
   .project-image-box { width: 100%; height: 250px; }
+  .contact-grid { grid-template-columns: 1fr !important; }
 }
 
 @media (max-width: 768px) {
   .services-carousel { grid-template-columns: 1fr; }
+  .project-slide { min-width: 100%; }
+  .massive-title { font-size: 5rem; }
+  
+  .team-member { padding: 1rem; }
+  .footer-bottom { flex-direction: column; text-align: center; }
 }
 
 /* --- Team Testimonial Slider --- */
