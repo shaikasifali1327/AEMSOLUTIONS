@@ -30,6 +30,7 @@
       <a href="#projects" class="nav-link">WORK</a>
       <a href="#services" class="nav-link">SERVICES</a>
       <a href="#about" class="nav-link">ABOUT</a>
+      <a href="#invoice" class="nav-link">INVOICE</a>
       <a href="#team" class="nav-link">TEAM</a>
       <a href="#contact" class="nav-link">CONTACT</a>
       <a href="https://wa.me/917013391943?text=Hi,%20could%20you%20share%20your%20pricing%20details?" target="_blank"
@@ -402,6 +403,75 @@
               </button>
             </div>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Invoice Component Section -->
+    <section id="invoice" class="section invoice-section" style="background-color: var(--c-lightgreen); padding: 100px 5%; display: flex; justify-content: center;">
+      <style>
+        .invoice-container { width: 100%; max-width: 900px; padding: 40px; margin: 0 auto; color: var(--c-black); }
+        .invoice-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 40px; border-bottom: var(--border-thick); padding-bottom: 30px; }
+        .invoice-title { font-size: clamp(3rem, 6vw, 5rem); line-height: 1; color: var(--c-blue); margin-bottom: 20px; font-family: var(--font-heading); text-transform: uppercase; }
+        .invoice-badge { display: inline-block; padding: 8px 16px; font-family: var(--font-heading); font-size: 1.2rem; border: var(--border-thick); border-radius: 20px; background: var(--c-yellow); transform: rotate(-2deg); box-shadow: 2px 2px 0 var(--c-black); }
+        .info-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin-bottom: 40px; text-align: left; }
+        .info-box h4 { font-size: 1.5rem; margin-bottom: 10px; color: var(--c-black); border-bottom: 2px dashed var(--c-black); padding-bottom: 5px; display: inline-block; font-family: var(--font-heading); }
+        .info-box p { font-weight: 600; line-height: 1.6; font-family: var(--font-body); }
+        .invoice-table-wrapper { width: 100%; }
+        .invoice-table { width: 100%; border-collapse: collapse; margin-bottom: 40px; border: var(--border-thick); }
+        .invoice-table th { background: var(--c-black); color: var(--c-white); font-family: var(--font-heading); font-size: 1.2rem; padding: 15px; text-align: left; border: var(--border-thick); text-transform: uppercase; }
+        .invoice-table td { padding: 15px; border: var(--border-thick); font-weight: 600; font-family: var(--font-body); }
+        .invoice-table tr:nth-child(even) { background: #f0f0f0; }
+        .totals-section { display: flex; justify-content: flex-end; }
+        .totals-box { width: 350px; border: var(--border-thick); background: var(--c-pink); }
+        .totals-row { display: flex; justify-content: space-between; padding: 15px 20px; border-bottom: var(--border-thick); font-weight: 600; font-size: 1.1rem; font-family: var(--font-body); }
+        .totals-row:last-child { border-bottom: none; background: var(--c-black); color: var(--c-yellow); font-family: var(--font-heading); font-size: 2rem; align-items: center; }
+        .invoice-footer-actions { display: flex; justify-content: space-between; align-items: center; margin-top: 50px; border-top: 2px dashed var(--c-black); padding-top: 30px; }
+        @media (max-width: 768px) {
+          .invoice-header { flex-direction: column; gap: 20px; } .info-grid { grid-template-columns: 1fr; }
+          .invoice-table-wrapper { overflow-x: auto; margin-bottom: 40px; border: var(--border-thick); }
+          .invoice-table { margin-bottom: 0; border: none; min-width: 600px; }
+          .totals-section { justify-content: flex-start; } .totals-box { width: 100%; }
+          .invoice-footer-actions { flex-direction: column; gap: 20px; align-items: flex-start; text-align: left; }
+        }
+      </style>
+
+      <div class="invoice-container brutal-card bg-white">
+        <header class="invoice-header">
+          <div><h1 class="invoice-title">INVOICE</h1><div class="invoice-badge">PARTIAL PAYMENT</div></div>
+          <div style="text-align: right; font-weight: 800; font-size: 1.1rem; font-family: var(--font-body);">
+            <p>INV NO. <span class="text-red">#AEM-2026-084</span></p><p>DATE: 05 APR 2026</p><p>DUE: 20 APR 2026</p>
+          </div>
+        </header>
+        <div class="info-grid">
+          <div class="info-box border-box">
+            <h4>FROM:</h4><p><strong>AEM Solutions</strong></p><p>1327 Developer Avenue</p><p>Web District, Silicon Valley</p><p>aem.solutions27@gmail.com</p>
+          </div>
+          <div class="info-box">
+            <h4>TO:</h4><p><strong>Acme Corp Inc.</strong></p><p>ATTN: Jane Doe</p><p>444 Enterprise Blvd</p><p>jane@acmecorp.com</p>
+          </div>
+        </div>
+        <div class="invoice-table-wrapper">
+          <table class="invoice-table">
+            <thead><tr><th>SERVICE DESCRIPTION</th><th>HRS/QTY</th><th>RATE</th><th>TOTAL</th></tr></thead>
+            <tbody>
+              <tr><td>AEM Frontend Architecture</td><td>40</td><td>$120.00</td><td>$4,800.00</td></tr>
+              <tr><td>Neo-Brutalist UI/UX Design Phase 1</td><td>25</td><td>$100.00</td><td>$2,500.00</td></tr>
+              <tr><td>Node.js API Integration</td><td>15</td><td>$110.00</td><td>$1,650.00</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="totals-section">
+          <div class="totals-box">
+            <div class="totals-row"><span>SUBTOTAL</span><span>$8,950.00</span></div>
+            <div class="totals-row"><span>DISCOUNT (5%)</span><span class="text-red">-$447.50</span></div>
+            <div class="totals-row"><span>TAX (8%)</span><span>$680.20</span></div>
+            <div class="totals-row"><span>TOTAL DUE</span><span>$9,182.70</span></div>
+          </div>
+        </div>
+        <div class="invoice-footer-actions">
+          <p style="font-weight: 600; max-width: 400px; font-size: 0.9rem; opacity: 0.8; font-family: var(--font-body);">Thank you for your business. Please remit payment via wire transfer within 15 days. Subject to 1.5% late fee per month.</p>
+          <button class="btn-brutal bg-blue-dark">DOWNLOAD PDF &darr;</button>
         </div>
       </div>
     </section>
